@@ -16,7 +16,7 @@ Yang bikin beda: **anti AI-vibe**. Desainnya pakai SVG geometric icons (bukan em
 - 🎬 **Spring physics motion** — `linear()` easing, staggered card entrance
 - 📱 **Responsive** — Container Queries + `@media` fallback
 - 🧱 **Glass-morphism cards** — transparent bg, subtle border, hover lift
-- 💬 **Float Telegram button** — bottom-right, bounce animation
+- 💬 **Float Social button** — Telegram / WhatsApp / Discord / Instagram / TikTok / YouTube, bounce animation
 - 🛑 **Kill the AI vibe** — 9 design rules: SVG icons, noise texture, Inter 650, asymmetric layouts
 - 🚀 **Auto deploy** — target `/var/www/agent.underone.id/<project>/`
 
